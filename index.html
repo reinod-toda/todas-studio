@@ -341,6 +341,7 @@ h2 { font-size: clamp(24px, 3.3vw, 36px); line-height: 1.14 }
 .sf-nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px }
 .sf-nav a:hover { color: var(--accent) }
 .sitefoot .foot { grid-column: 1 / -1 }
+.sf-navs { display: grid; gap: 12px; align-content: start }
 @media (max-width: 700px) { .sitefoot { grid-template-columns: minmax(0, 1fr) } .sf-nav { justify-content: flex-start } }
 
 /* ---------- оформление v3: тёмный космос, 3D-сцена на фоне, стекло и неон (одна тема намеренно) ---------- */
@@ -1029,7 +1030,8 @@ h3 { line-height: 1.12 }
 
   <footer class="sitefoot">
     <div class="sf-brand"><a class="logo" href="#top" aria-label="Todas.Studio"><svg class="lm" viewBox="12 16 77 72" aria-hidden="true"><path fill="currentColor" d="M26 18H70L62 42V74A12 12 0 0 1 38 74V42H26A12 12 0 0 1 26 18Z"/><path fill="currentColor" d="M75 18A12 12 0 0 1 75 42H67Z"/></svg><span>todas<small>.studio</small></span></a><p>Telegram-боты, Mini Apps, сайты и ролики для бизнеса в Ташкенте.</p><p class="sf-tel"><a href="tel:+998200364050">+998 (20) 036 40 50</a><a href="tel:+998200365040">+998 (20) 036 50 40</a><a href="https://t.me/todas_studio" target="_blank" rel="noopener">@todas_studio</a></p></div>
-    <nav class="sf-nav" aria-label="Разделы"><a href="#demo">Демо</a><a href="#industries">Отрасли</a><a href="#reels">Ролики</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#lead">Оставить заявку</a></nav>
+    <div class="sf-navs"><nav class="sf-nav sf-svc" aria-label="Услуги"><a href="https://todas.uz/telegram-bot/" data-ru-href="https://todas.uz/telegram-bot/" data-uz-href="https://todas.uz/uz/telegram-bot/">Telegram-боты</a><a href="https://todas.uz/mini-app/" data-ru-href="https://todas.uz/mini-app/" data-uz-href="https://todas.uz/uz/mini-app/">Mini Apps</a><a href="https://todas.uz/sayt/" data-ru-href="https://todas.uz/sayt/" data-uz-href="https://todas.uz/uz/sayt/">Создание сайтов</a><a href="https://todas.uz/reels/" data-ru-href="https://todas.uz/reels/" data-uz-href="https://todas.uz/uz/reels/">Ролики для Reels</a></nav>
+    <nav class="sf-nav" aria-label="Разделы"><a href="#demo">Демо</a><a href="#industries">Отрасли</a><a href="#reels">Ролики</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#lead">Оставить заявку</a></nav></div>
     <p class="foot">Все компании, цены и цифры в демо придуманы для примера. © Todas.Studio, Ташкент</p>
   </footer>
 </div>
@@ -1037,6 +1039,7 @@ h3 { line-height: 1.12 }
 <script>
 window.__I18N = {
 uz: {
+  'Услуги': 'Xizmatlar', 'Telegram-боты': 'Telegram-botlar', 'Создание сайтов': 'Sayt yaratish', 'Ролики для Reels': 'Reels uchun roliklar',
   'Todas.Studio — демо': 'Todas.Studio — demo',
   'Разделы': 'Bo‘limlar', 'Язык': 'Til', 'Меню': 'Menyu', 'Попробуйте как клиент': 'Mijoz kabi sinab ko‘ring', 'Что сделаем для вас': 'Siz uchun nima qilamiz', 'Reels и TikTok': 'Reels va TikTok', 'Все услуги и цены': 'Barcha xizmatlar va narxlar', 'Ответы на частые вопросы': 'Ko‘p beriladigan savollarga javoblar', 'Позвоните нам': 'Bizga qo‘ng‘iroq qiling', 'Свяжитесь с нами': 'Biz bilan bog‘laning', 'Написать в Telegram': 'Telegram’da yozish', 'Позвонить': 'Qo‘ng‘iroq qilish',
   'Расскажем, как бот или сайт поможет вашему бизнесу, и ответим на вопросы.': 'Bot yoki sayt biznesingizga qanday yordam berishini aytamiz va savollaringizga javob beramiz.',
@@ -1098,6 +1101,7 @@ uz: {
   'Все компании, цены и цифры в демо придуманы для примера. © Todas.Studio, Ташкент': 'Demodagi barcha kompaniyalar, narxlar va raqamlar misol uchun o‘ylab topilgan. © Todas.Studio, Toshkent'
 },
 en: {
+  'Услуги': 'Services', 'Telegram-боты': 'Telegram bots', 'Создание сайтов': 'Websites', 'Ролики для Reels': 'Reels videos',
   'Todas.Studio — демо': 'Todas.Studio — demo',
   'Разделы': 'Sections', 'Язык': 'Language', 'Меню': 'Menu', 'Попробуйте как клиент': 'Try it like a customer', 'Что сделаем для вас': 'What we’ll build for you', 'Reels и TikTok': 'Reels and TikTok', 'Все услуги и цены': 'All services and prices', 'Ответы на частые вопросы': 'Answers to common questions', 'Позвоните нам': 'Call us', 'Свяжитесь с нами': 'Contact us', 'Написать в Telegram': 'Message us on Telegram', 'Позвонить': 'Call',
   'Расскажем, как бот или сайт поможет вашему бизнесу, и ответим на вопросы.': 'We’ll tell you how a bot or website can help your business and answer your questions.',
@@ -1166,6 +1170,7 @@ en: {
   const LANGS = ['ru', 'uz', 'en'];
   let LANG = 'ru';
   try { const s = localStorage.getItem('todas-lang'); if (LANGS.includes(s)) LANG = s; } catch (e) {}
+  try { const q = new URLSearchParams(location.search).get('lang'); if (LANGS.includes(q)) { LANG = q; localStorage.setItem('todas-lang', q); } } catch (e) {}
   const L = (ru, uz, en) => LANG === 'uz' ? uz : LANG === 'en' ? en : ru;
   const cap = s => s[0].toUpperCase() + s.slice(1);
   const N = x => (LANG !== 'ru' && x[LANG]) ? x[LANG] : x.n;
@@ -2136,6 +2141,7 @@ en: {
     attrEls.forEach(o => { if (o.ph != null) o.el.setAttribute('placeholder', tr(o.ph)); if (o.al != null) o.el.setAttribute('aria-label', tr(o.al)); });
     document.title = tr(ruTitle);
     document.documentElement.lang = LANG;
+    document.querySelectorAll('[data-uz-href]').forEach(a => { a.href = LANG === 'uz' ? a.dataset.uzHref : a.dataset.ruHref; });
     document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === LANG)));
   }
 
@@ -2489,6 +2495,9 @@ en: {
   route(true);
   if (location.hash) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
   scrollTo(0, 0); addEventListener('load', () => { if (scrollY < innerHeight * 3) scrollTo(0, 0); }, { once: true });
+  /* переход со страниц услуг: /?s=lead — сразу к нужному разделу */
+  try { const sec = document.getElementById(new URLSearchParams(location.search).get('s') || '');
+    if (sec) { history.replaceState(null, '', location.pathname); const go = () => sec.scrollIntoView(); requestAnimationFrame(go); addEventListener('load', go, { once: true }); } } catch (e) {}
 })();
 </script>
 

@@ -1,2 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://todas.uz/</loc><lastmod>2026-11-30</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://todas.uz/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://todas.uz/telegram-bot/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://todas.uz/telegram-bot/"/><xhtml:link rel="alternate" hreflang="uz" href="https://todas.uz/uz/telegram-bot/"/></url>
+<url><loc>https://todas.uz/uz/telegram-bot/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://todas.uz/telegram-bot/"/><xhtml:link rel="alternate" hreflang="uz" href="https://todas.uz/uz/telegram-bot/"/></url>
+<url><loc>https://todas.uz/mini-app/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://todas.uz/mini-app/"/><xhtml:link rel="alternate" hreflang="uz" href="https://todas.uz/uz/mini-app/"/></url>
+<url><loc>https://todas.uz/uz/mini-app/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://todas.uz/mini-app/"/><xhtml:link rel="alternate" hreflang="uz" href="https://todas.uz/uz/mini-app/"/></url>
+<url><loc>https://todas.uz/sayt/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://todas.uz/sayt/"/><xhtml:link rel="alternate" hreflang="uz" href="https://todas.uz/uz/sayt/"/></url>
+<url><loc>https://todas.uz/uz/sayt/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://todas.uz/sayt/"/><xhtml:link rel="alternate" hreflang="uz" href="https://todas.uz/uz/sayt/"/></url>
+<url><loc>https://todas.uz/reels/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://todas.uz/reels/"/><xhtml:link rel="alternate" hreflang="uz" href="https://todas.uz/uz/reels/"/></url>
+<url><loc>https://todas.uz/uz/reels/</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://todas.uz/reels/"/><xhtml:link rel="alternate" hreflang="uz" href="https://todas.uz/uz/reels/"/></url>
+</urlset>
