@@ -715,6 +715,17 @@ body.menu-open .navlinks a.nl:hover { transition-delay: 0s }
 .nl-sub { margin: 18px 6px 2px; color: var(--muted); font-size: 13px; font-weight: 600 }
 .navlinks a.tel { margin-top: 0; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.04); box-shadow: inset 0 0 0 1px var(--glass-line); color: var(--ink); font-weight: 600 }
 .navlinks a.tel:hover { background: rgba(232,41,63,.14) }
+/* меню не уезжает вбок: свечение ::before шире панели, поэтому режем горизонтальную прокрутку; страница под меню не листается */
+.navlinks { overflow-x: hidden; overscroll-behavior: contain; touch-action: pan-y }
+.navlinks::before { position: fixed; inset: 0; background-size: 150% 150%; background-position: 50% 50%; will-change: background-position; animation: nlGlow2 9s ease-in-out infinite alternate }
+@keyframes nlGlow2 { from { background-position: 50% 50% } to { background-position: 68% 30% } }
+html:has(body.menu-open), body.menu-open { overflow: hidden }
+@media (hover: none) { .navlinks a.nl:hover { transform: none } }
+/* телефон: меню на весь экран */
+@media (max-width: 600px) {
+  .navlinks { width: 100%; border-left: 0; padding: calc(env(safe-area-inset-top, 0px) + 80px) max(18px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 28px) max(18px, env(safe-area-inset-left, 0px)) }
+  html[data-theme="light"] .navlinks, .navlinks { box-shadow: none }
+}
 
 /* телефон тоньше и реалистичнее: узкий металлический ободок, почти незаметная рамка, пропорции большого флагмана */
 .phone { padding: 2px; border-radius: 58px;
