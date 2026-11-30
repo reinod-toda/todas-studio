@@ -149,3 +149,6 @@ footer .logo{color:var(--ink);margin-bottom:10px}
 @media (max-width:640px){h1{line-height:1}h2{line-height:1.02}.facts .fact b{font-size:21px}}
 img{height:auto}.nw{white-space:nowrap}
 .tel{gap:12px}.tel b{white-space:nowrap}.tel small{text-align:right;line-height:1.2}
+.chips{gap:8px 22px}.chips span{background:none;border:0;border-radius:0;padding:4px 0;font-weight:600;display:inline-flex;align-items:center;gap:9px}
+.chips span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.chips-cta{margin-top:26px}

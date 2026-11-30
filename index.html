@@ -2148,7 +2148,7 @@ en: {
     attrEls.forEach(o => { if (o.ph != null) o.el.setAttribute('placeholder', tr(o.ph)); if (o.al != null) o.el.setAttribute('aria-label', tr(o.al)); });
     document.title = tr(ruTitle);
     document.documentElement.lang = LANG;
-    document.querySelectorAll('[data-uz-href]').forEach(a => { a.href = LANG === 'uz' ? a.dataset.uzHref : a.dataset.ruHref; });
+    document.querySelectorAll('[data-uz-href]').forEach(a => { a.href = LANG === 'ru' ? a.dataset.ruHref : a.dataset.ruHref.replace('todas.uz/', 'todas.uz/' + LANG + '/'); });
     document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === LANG)));
   }
 
