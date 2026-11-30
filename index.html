@@ -2632,8 +2632,15 @@ en: {
     });
   });
   /* подсветка карточек под курсором */
+  /* когда курсор уходит с карточки, подсветка гаснет, иначе на ней остаётся пятно */
+  let spotCard = null;
+  const spotOff = () => { if (spotCard) { spotCard.style.removeProperty('--mx'); spotCard.style.removeProperty('--my'); spotCard = null; } };
   document.addEventListener('pointermove', e => { const c = e.target.closest && e.target.closest('.svc, .indc, .cgroup, .faq details, .leadform, .leadout, .feed');
-    if (!c) return; const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); }, { passive: true });
+    if (c !== spotCard) spotOff();
+    if (!c || e.pointerType === 'touch') return; spotCard = c;
+    const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', spotOff);
+  addEventListener('scroll', spotOff, { passive: true });
 
   /* 3D-наклон карточек за курсором */
   if (!reduce && matchMedia('(hover: hover)').matches) {
