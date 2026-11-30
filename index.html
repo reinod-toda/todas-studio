@@ -789,6 +789,9 @@ html:has(body.menu-open), body.menu-open { overflow: hidden }
   background: radial-gradient(420px circle at var(--mx, -500px) var(--my, -500px), rgba(var(--h1), .2), transparent 60%),
     linear-gradient(160deg, rgba(var(--h1), .1), rgba(var(--h2), .04) 60%, transparent), var(--glass);
   border-color: rgba(var(--h1), .26) }
+/* вопросы: карточки широкие и стоят в два столбца, градиент слева направо делал правый столбец синее — оттенок ровный */
+.section .faq details { background: radial-gradient(420px circle at var(--mx, -500px) var(--my, -500px), rgba(var(--h1), .2), transparent 60%),
+    linear-gradient(rgba(var(--h1), .05), rgba(var(--h1), .05)), var(--glass) }
 .section .indc:hover, .section .faq details[open] { border-color: rgba(var(--h1), .55) }
 .section .indc .ic { background: linear-gradient(135deg, rgba(var(--h1), .32), rgba(var(--h2), .2)) }
 .section .faq summary::after { border-color: var(--hl) }
